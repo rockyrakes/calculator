@@ -1,0 +1,75 @@
+.App {
+  text-align: center;
+  font-family: 'Poppins', sans-serif;
+  background: #f2f3f5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+h1 {
+  color: #333;
+}
+
+.calculator {
+  background: #fff;
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+  width: 260px;
+}
+
+input {
+  width: 100%;
+  height: 50px;
+  text-align: right;
+  margin-bottom: 10px;
+  font-size: 1.5em;
+  padding-right: 10px;
+  border: none;
+  border-bottom: 2px solid #ccc;
+  outline: none;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 15px;
+  font-size: 1.2em;
+  border: none;
+  background: #ececec;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #d6d6d6;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+button:nth-child(4n) {
+  background: #ffb84d;
+}
+
+button:nth-child(4n):hover {
+  background: #ffaa00;
+}
+
+button:last-child {
+  background: #ff6b6b;
+  color: white;
+}
+
+button:last-child:hover {
+  background: #ff4040;
+}
